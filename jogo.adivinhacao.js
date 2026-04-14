@@ -4,14 +4,14 @@ const rl = readline.createInterface({
     output: process.stdout,
     });
 
-    const numeroSecreto = Math.floor(Math.random() * 200) + 1;
+    const numeroSecreto = Math.floor(Math.random() * 300) + 1;
     let tentativas = 1;
 
     console.log("Bem-vindo ao jogo de adivinhação!");
 
     
     function perguntar () {
-        rl.question("Tente adivinhar o número entre 1 e 200: ", (resposta) => {
+        rl.question("Tente adivinhar o número entre 1 e 300: ", (resposta) => {
             const palpite = parseInt(resposta);
 
             if (palpite === numeroSecreto) {
